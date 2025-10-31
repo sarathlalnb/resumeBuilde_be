@@ -1,0 +1,30 @@
+{
+  "resumeDatas": [
+    {
+      "id": "ffcb",
+      "fullName": "Sarath lal",
+      "jobTitle": "react developer",
+      "location": "tvm",
+      "email": "sarath@gmail.comwedrf",
+      "phoneNumber": "9876543211",
+      "gitHub": "git",
+      "linkedin": "link",
+      "portfolio": "port",
+      "courseName": "qwerty",
+      "collegeName": "wert",
+      "university": "yert",
+      "yearOfPassout": "2028",
+      "jobOfWork": "oiuy",
+      "companyName": "kjhg",
+      "locationOfWork": "kjhg",
+      "durationOfWork": "kjhg",
+      "summary": "I'm a passionate full-stack developer with hands-on experience in React ,Node ...",
+      "skills": [
+        "MongoDB",
+        "Angular",
+        "Express",
+        ""
+      ]
+    }
+  ]
+}
